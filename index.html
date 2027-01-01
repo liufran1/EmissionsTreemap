@@ -21,15 +21,11 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
 <script src="https://d3js.org/d3.v7.min.js"></script>
+<link rel="stylesheet" href="https://franklinliu.com/theme.css">
 <style>
+  /* --font, --bg, --surface, --line and --ink* come from theme.css */
   :root {
-    --bg:        #f8f9fc;
-    --surface:   #ffffff;
-    --line:      oklch(0.90 0.008 80);
     --line-2:    oklch(0.82 0.01 80);
-    --ink:       oklch(0.20 0.01 80);
-    --ink-2:     oklch(0.42 0.01 80);
-    --ink-3:     oklch(0.58 0.01 80);
     --accent:    oklch(0.58 0.17 35);
     --accent-2:  oklch(0.58 0.17 35 / 0.10);
 
@@ -50,7 +46,7 @@
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
   body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 15px;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
@@ -64,7 +60,7 @@
 
   /* ---------- Header ---------- */
   .eyebrow {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 12px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -81,7 +77,7 @@
     display: inline-block;
   }
   h1 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-weight: 300;
     font-size: 52px;
     line-height: 1.05;
@@ -115,7 +111,7 @@
     padding: 18px 20px;
   }
   .stat .num {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 28px;
     font-weight: 400;
     letter-spacing: -0.01em;
@@ -123,7 +119,7 @@
     margin-bottom: 6px;
   }
   .stat .num .unit {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 13px;
     color: var(--ink-3);
     margin-left: 4px;
@@ -147,7 +143,7 @@
     margin-bottom: 28px;
   }
   .ctrl-label {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 11px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -266,7 +262,7 @@
     flex-wrap: wrap;
   }
   .chart-title {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 20px;
     font-weight: 500;
     letter-spacing: -0.01em;
@@ -276,7 +272,7 @@
     color: var(--ink-3);
   }
   .chart-total {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 13px;
     color: var(--ink-2);
   }
@@ -296,7 +292,7 @@
   .cell.dim { opacity: 0.35; }
   .cell-label {
     fill: #fff;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 11px;
     font-weight: 500;
     pointer-events: none;
@@ -306,13 +302,13 @@
   }
   .cell-value {
     fill: rgba(255,255,255,0.78);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 10px;
     pointer-events: none;
   }
   .group-label {
     fill: var(--ink);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: var(--font);
     font-size: 13px;
     font-weight: 600;
     pointer-events: none;
@@ -362,7 +358,7 @@
   }
   .tt.show { opacity: 1; }
   .tt .name { font-weight: 600; margin-bottom: 4px; }
-  .tt .val { font-family: Arial, Helvetica, sans-serif; color: oklch(0.85 0.01 80); }
+  .tt .val { font-family: var(--font); color: oklch(0.85 0.01 80); }
   .tt .sub { font-size: 11px; color: oklch(0.72 0.01 80); margin-top: 2px; }
 
   /* loading */
